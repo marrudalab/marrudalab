@@ -1,4 +1,4 @@
-<h1 align="center">Marcos Arruda — MarkusEagle39</h1>
+<h1 align="center">Marcos Arruda — marrudalab</h1>
 
 <p align="center">
   <img src="assets/marcos-banner.svg" width="100%" alt="Marcos Arruda — Software Engineer e Full Stack Developer. Tecnologia que aproxima pessoas." />
@@ -13,7 +13,7 @@
 
 ## 👋 Sobre mim
 
-Sou **Marcos Arruda (MarkusEagle39)**, desenvolvedor de software com experiência em **Front-End**, interfaces digitais e Engenharia de Software. Gosto de transformar ideias em aplicações úteis, com atenção à **acessibilidade e à inclusão**.
+Sou **Marcos Arruda (marrudalab)**, desenvolvedor de software com experiência em **Front-End**, interfaces digitais e Engenharia de Software. Gosto de transformar ideias em aplicações úteis, com atenção à **acessibilidade e à inclusão**.
 
 Também exploro Inteligência Artificial no desenvolvimento e amplio meus conhecimentos em **Back-End com Python**. Meus projetos passam por ferramentas para o dia a dia, comunicação e jogos para navegador.
 
@@ -31,7 +31,7 @@ Leia QR Codes pela câmera do celular ou computador e exporte as capturas em **T
 
 **JavaScript · Câmera · Exportação**
 
-<a href="https://markuseagle39.github.io/QR-Code-Scanner-to-export/">↗ Demo</a> · <a href="https://github.com/MarkusEagle39/QR-Code-Scanner-to-export">Código-fonte</a>
+<a href="https://marrudalab.github.io/QR-Code-Scanner-to-export/">↗ Demo</a> · <a href="https://github.com/marrudalab/QR-Code-Scanner-to-export">Código-fonte</a>
 
 </td>
 <td width="50%" valign="top">
@@ -42,7 +42,7 @@ Jogo inspirado no Simon/Genius, com **feedback sonoro**, vibração em dispositi
 
 **Memória · Acessibilidade · Web**
 
-<a href="https://markuseagle39.github.io/Eco-Accessible-Memory-Game/">↗ Demo</a> · <a href="https://github.com/MarkusEagle39/Eco-Accessible-Memory-Game">Código-fonte</a>
+<a href="https://marrudalab.github.io/Eco-Accessible-Memory-Game/">↗ Demo</a> · <a href="https://github.com/marrudalab/Eco-Accessible-Memory-Game">Código-fonte</a>
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ Protótipo com **quatro colunas de notas**, três dificuldades e controles por t
 
 **Ritmo · Interação · Web**
 
-<a href="https://markuseagle39.github.io/RHYTHM-HARMONY/">↗ Demo</a> · <a href="https://github.com/MarkusEagle39/RHYTHM-HARMONY">Código-fonte</a>
+<a href="https://marrudalab.github.io/RHYTHM-HARMONY/">↗ Demo</a> · <a href="https://github.com/marrudalab/RHYTHM-HARMONY">Código-fonte</a>
 
 </td>
 <td width="50%" valign="top">
@@ -66,7 +66,7 @@ PWA de **voz para texto em tempo real**, criada para facilitar a comunicação e
 
 **Comunicação · Acessibilidade · PWA**
 
-<a href="https://markuseagle39.github.io/transcricao/">↗ Demo</a> · <a href="https://github.com/MarkusEagle39/transcricao">Código-fonte</a>
+<a href="https://marrudalab.github.io/transcricao/">↗ Demo</a> · <a href="https://github.com/marrudalab/transcricao">Código-fonte</a>
 
 </td>
 </tr>
@@ -79,7 +79,7 @@ Piloto de acessibilidade para acompanhar emissoras de rádio com **legendas auto
 
 **Acessibilidade · Inteligência Artificial · Transcrição**
 
-<a href="https://markuseagle39.github.io/radio-em-texto/">↗ Demo</a> · <a href="https://github.com/MarkusEagle39/radio-em-texto">Código-fonte</a>
+<a href="https://marrudalab.github.io/radio-em-texto/">↗ Demo</a> · <a href="https://github.com/marrudalab/radio-em-texto">Código-fonte</a>
 
 </td>
 </tr>
